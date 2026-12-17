@@ -1,4 +1,3 @@
-# Data-Driven-Climate-Change-Impact-Analysis
 # Global Climate Change Impact Analysis (1901–2025)
 
 An end-to-end data analytics and business intelligence project examining 125 years of historical climate data (CRU TS 4.10 via World Bank CCKP API) across 244 countries and territories using **Python** and **Microsoft Power BI**.
