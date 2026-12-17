@@ -25,4 +25,4 @@ Raw historical climate datasets are large (369,000+ rows in nested JSON) and dif
 - `images/` — Dashboard screenshots & key analysis charts
 
 ## Author
-**Ankush Singh**
+**Ankush Raj**
